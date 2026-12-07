@@ -8,14 +8,15 @@
 <br>
 
 ## Core Stack
-- **Languages** — C++, JavaScript
-- **Core Concepts** — Data Structures & Algorithms (500+ LeetCode problems), Object-Oriented Programming (OOP), API Design(REST)
+- **Languages** — C++, JavaScript, Python
+- **Core Concepts** — Data Structures & Algorithms (550+ LeetCode problems), Object-Oriented Programming (OOP), API Design(REST)
 - **Frontend** — React.js, Redux, Tailwind CSS, HTML5/CSS3
-- **Backend** — Node.js, Express.js, Mongoose, Prisma ORM, JWT Authentication, Socket.io
+- **Backend** — Node.js, Express.js, Mongoose, Prisma ORM, Socket.io, JWT Authentication
+- **AI / ML** — Sentence Transformers, Vector Embeddings, Semantic Search, ChromaDB, Gemini API, Streamlit
 - **Databases & Caching** — MongoDB, PostgreSQL, Redis
-- **Security** — Authentication & Authorization, CSRF Protection, Rate Limiting, XSS Sanitization
+- **Security** — CSRF Protection, Rate Limiting, XSS Sanitization
 - **DevOps & CI/CD** — Docker, Docker Compose, GitHub Actions, GitHub Container Registry (GHCR)
-- **Tools** — Git, GitHub, VS Code, Postman
+- **Tools** — Git, GitHub, Postman
 <br>
 
 ## Featured Project
@@ -42,15 +43,15 @@
 ## Also Shipped
 | Project | What it does | Stack |
 |:---|:---|:---|
+| [Semantic Search Engine](https://github.com/lakshyaagra/Semantic_Search_Engine) | Searches text documents by meaning rather than keywords, with chunking, source filtering and Precision@K / Recall@K evaluation | Python, Sentence Transformers, ChromaDB, Streamlit |
 | [K72 Website Clone](https://github.com/lakshyaagra/K72-Website-Clone) | Pixel-close, fully responsive clone with a reusable component architecture and GSAP-driven page transitions | React.js, Tailwind CSS, GSAP, Vite |
 | [LeetMetrics](https://github.com/lakshyaagra/LeetMetrics) | Fetches and visualizes LeetCode stats via GraphQL, with real-time progress indicators | JavaScript, GraphQL, Fetch API |
-| [Typing Speed Test](https://github.com/lakshyaagra/Typing-Speed-Test) | Real-time WPM and accuracy tracker with per-character feedback and multiple modes | HTML, Tailwind CSS, JavaScript |
 <br>
 
 ## Stats
 <div align="center">
 <h3>
-  500+ problems solved across Arrays, Strings, Trees, Graphs, and more · 🔥 Max Streak: <b>366 days</b> · 5⭐ C++ badge + Problem Solving (Gold) on <a href="https://www.hackerrank.com/profile/lakshyaagrawal72">HackerRank</a>
+  550+ problems solved across Arrays, Strings, Trees, Graphs, DP and more · 🔥 Max Streak: <b>371 days</b> · 5⭐ C++ badge + Problem Solving (Gold) on <a href="https://www.hackerrank.com/profile/lakshyaagrawal72">HackerRank</a>
 </h3>
 <br>
 <table>
